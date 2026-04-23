@@ -1,0 +1,82 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>Control de Stock</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/stock.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+					<header id="header">
+						<div class="inner">
+
+							<!-- Logo -->
+								<a href="index.html" class="logo">
+									<span class="symbol"><img src="images/logo.svg" alt="" /></span><span class="title"></span>
+								</a>
+						</div>
+					</header>
+				<!-- Main -->
+					<div id="main">
+						<div class="inner">
+							<header>
+								<h1>Control de Stock</h1>
+									<p>Carga y controla articulos como lapicera, globos, colores, cuadernos y mas.</p>
+							</header>
+
+								<section class="stock-panel">
+									<div class="stock-toolbar">
+										<input id="searchInput" type="text" placeholder="Buscar articulo..." />
+										<span id="stockSummary">0 articulos</span>
+									</div>
+
+									<form id="productForm" class="stock-form">
+										<input id="productName" type="text" placeholder="Nombre del articulo (ej: Lapicera)" required />
+										<input id="productCategory" type="text" placeholder="Categoria (ej: Utiles)" required />
+										<input id="productSerial" type="text" placeholder="Numero de serie (ej: LP-001)" />
+										<input id="productStock" type="number" min="0" step="1" placeholder="Cantidad" required />
+										<input id="productPrice" type="number" min="0" step="0.01" placeholder="Precio" required />
+										<button type="submit" class="primary">Agregar</button>
+									</form>
+
+									<div class="table-wrap">
+										<table id="stockTable">
+											<thead>
+												<tr>
+													<th>Articulo</th>
+													<th>Categoria</th>
+													<th>Nro Serie</th>
+													<th>Cantidad</th>
+													<th>Precio</th>
+													<th>Total</th>
+													<th>Acciones</th>
+												</tr>
+											</thead>
+											<tbody id="stockBody"></tbody>
+										</table>
+									</div>
+
+									<div class="stock-footer">
+										<strong id="inventoryTotal">Total inventario: $0.00</strong>
+									</div>
+								</section>
+						</div>
+					</div>
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+			<script src="assets/js/stock.js"></script>
+
+	</body>
+</html>

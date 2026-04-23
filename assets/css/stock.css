@@ -1,0 +1,158 @@
+/* Stock app styles */
+
+.stock-panel {
+	background: #f8fafb;
+	border-radius: 1rem;
+	padding: 1.5rem;
+	box-shadow: 0 0.75rem 2rem rgba(0, 0, 0, 0.08);
+}
+
+.stock-toolbar {
+	display: flex;
+	gap: 1rem;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 1.25rem;
+}
+
+#searchInput {
+	max-width: 22rem;
+}
+
+#stockSummary {
+	font-weight: 700;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
+	font-size: 0.85rem;
+	color: #3a4960;
+}
+
+.stock-form {
+	display: grid;
+	grid-template-columns: 1.8fr 1.2fr 1.2fr 0.8fr 0.9fr auto;
+	gap: 0.75rem;
+	margin-bottom: 1.25rem;
+}
+
+.stock-form input {
+	margin-bottom: 0;
+}
+
+.stock-form button {
+	min-width: 8rem;
+	height: 100%;
+}
+
+.table-wrap {
+	overflow-x: auto;
+	margin-bottom: 1rem;
+}
+
+#stockTable {
+	width: 100%;
+	border-collapse: collapse;
+	min-width: 900px;
+}
+
+#stockTable th,
+#stockTable td {
+	padding: 0.8rem 0.6rem;
+	border-bottom: 1px solid #dbe2ea;
+	text-align: left;
+	vertical-align: middle;
+}
+
+#stockTable th {
+	font-size: 0.82rem;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	color: #5f6d82;
+}
+
+.low-stock {
+	color: #9a1f1f;
+	font-weight: 700;
+}
+
+.action-group {
+	display: flex;
+	gap: 0.35rem;
+	flex-wrap: wrap;
+}
+
+.action-group button {
+	min-width: 2.4rem;
+	height: 2.4rem;
+	line-height: 2.4rem;
+	padding: 0;
+	font-size: 0.78rem;
+}
+
+.action-minus,
+.action-plus {
+	background: #2e6e8e;
+	color: #ffffff;
+	border: 0;
+}
+
+.action-edit {
+	background: #5a7a3a;
+	color: #ffffff;
+	border: 0;
+	font-size: 0.9rem;
+}
+
+.action-delete {
+	background: #8f3232;
+	color: #ffffff;
+	border: 0;
+}
+
+.stock-footer {
+	display: flex;
+	justify-content: flex-start;
+	align-items: center;
+	gap: 1rem;
+	flex-wrap: wrap;
+}
+
+#inventoryTotal {
+	margin: 0;
+	font-size: 1rem;
+}
+
+.stock-form button.editing {
+	background: #5a7a3a;
+	color: #ffffff;
+}
+
+.empty-row {
+	text-align: center;
+	color: #6a788c;
+	font-style: italic;
+}
+
+@media screen and (max-width: 980px) {
+	.stock-form {
+		grid-template-columns: 1fr 1fr;
+	}
+
+	.stock-form button {
+		grid-column: 1 / -1;
+	}
+}
+
+@media screen and (max-width: 736px) {
+	.stock-panel {
+		padding: 1rem;
+	}
+
+	.stock-toolbar {
+		flex-direction: column;
+		align-items: stretch;
+	}
+
+	#searchInput {
+		max-width: none;
+	}
+}
